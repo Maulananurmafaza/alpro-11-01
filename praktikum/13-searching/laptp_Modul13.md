@@ -57,8 +57,7 @@ func main() {
 ```
 
 ##### Output
-
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/praktikum/13-searching/tp/digitPuluhan/digitPuluhan_output.png
 
 #### Deskripsi
 Soal ini membahas sistem pengolahan data angka ingin mencari bilangan dengan digit puluhan (digit kedua dari kanan) terbesar dan terkecil dari sekumpulan bilangan bulat positif. Lalu aturan pemilihan misal Bilangan dengan digit puluhan terbesar; jika terdapat beberapa bilangan dengan digit puluhan terbesar yang sama, pilih bilangan yang nilainya paling besar. Lalu sebaliknya
@@ -150,9 +149,10 @@ func main() {
 ```
 
 ##### Output
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/praktikum/13-searching/tp/lomba/lomba_output.png
 
 #### Deskripsi
 Program ini digunakan untuk mengelola data peserta lomba coding yang terdiri dari ID, nama, nilai akhir, dan durasi pengerjaan tes. Program menentukan peserta terbaik dengan nilai tertinggi, peserta dengan nilai terendah, serta menghitung jumlah peserta yang nilainya di atas rata-rata seluruh peserta. Jika terdapat nilai yang sama, pemilihan peserta ditentukan berdasarkan durasi pengerjaan tes. Pengolahan data dilakukan menggunakan array, struct, fungsi, dan perulangan tanpa mengurutkan data peserta.
+
 ## Kesimpulan
  Dari kedua soal ini kita dapat membantu menyelesaikan permasalahan pengolahan data secara efektif. Pada soal pertama, program digunakan untuk mencari bilangan dengan digit puluhan terbesar dan terkecil berdasarkan ketentuan tertentu. Pada soal kedua, program digunakan untuk menentukan peserta lomba terbaik, peserta dengan nilai terendah, serta menghitung jumlah peserta yang nilainya di atas rata-rata. Kedua soal ini melatih pemahaman tentang penggunaan array, fungsi, perulangan, dan percabangan dalam pengolahan data tanpa harus mengurutkan seluruh data.

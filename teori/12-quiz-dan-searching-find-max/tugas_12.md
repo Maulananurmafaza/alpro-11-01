@@ -77,3 +77,4 @@ func main() {
 }
 ```
 ##### output
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/teori/12-quiz-dan-searching-find-max/turboSirquit_output.png

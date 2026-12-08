@@ -79,7 +79,7 @@ func main() {
 ```
 
 ##### Output
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/praktikum/14-sorting/tp/digitPuluhan/digitPuluhan_output.png
 
 #### Deskripsi
 Soal ini membahas pengurutan sekumpulan bilangan bulat positif menggunakan metode Insertion Sort Modifikasi. Pengurutan dilakukan berdasarkan digit puluhan secara ascending (dari kecil ke besar). Jika terdapat bilangan dengan digit puluhan yang sama, pengurutan dilanjutkan berdasarkan nilai bilangan secara ascending. Setelah data terurut, program menggunakan Sequential Search untuk mencari dan menampilkan semua bilangan yang memiliki digit puluhan sesuai dengan angka yang dicari.
@@ -155,7 +155,7 @@ func main() {
 ```
 
 ##### Output
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/praktikum/14-sorting/tp/lomba/lomba_output.png
 
 #### Deskripsi
 Panitia sebuah lomba coding ingin mengelola data peserta lomba. Setiap peserta memiliki ID, nama, nilai akhir tes, dan durasi pengerjaan tes (dalam menit). Panitia ingin mengurutkan data peserta menggunakan metode Selection Sort berdasarkan nilai akhir secara descending; jika nilai sama, diurutkan berdasarkan durasi pengerjaan lebih cepat (ascending). Setelah itu, panitia ingin mengetahui peringkat seorang peserta berdasarkan ID-nya menggunakan Sequential Search.

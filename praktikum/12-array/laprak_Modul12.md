@@ -4,7 +4,7 @@
 ## Dasar Teori
 
 ### A. Array
-
+struktur data yang menyimpan banyak nilai dalam satu variabel di lokasi memori berurutan, biasanya dengan tipe data yang sama, dan diakses memakai nomor urut yang disebut indeks.
 
 ## Guided
 

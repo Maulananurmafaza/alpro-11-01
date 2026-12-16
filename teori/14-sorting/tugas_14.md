@@ -62,7 +62,7 @@ func main (){
 }
 ```
 ##### output
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/teori/14-sorting/soal-1/modus_output.png
 
 ##### 2. Pasangan Terdekat
 #### Kode
@@ -120,7 +120,7 @@ func main() {
 }
 ```
 ##### output
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/teori/14-sorting/soal-2/pasanganTerdekat_output.png
 
 ##### 3. Peringkat Nilai Akhir
 #### Kode
@@ -176,3 +176,4 @@ func main() {
 }
 ```
 ##### output
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/teori/14-sorting/soal-3/peringkatNilaiAkhir_output.png

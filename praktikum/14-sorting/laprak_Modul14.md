@@ -202,7 +202,7 @@ func main (){
 ```
 
 ##### Output
-
+https://github.com/Maulananurmafaza/alpro-11-01/blob/main/praktikum/14-sorting/unguided/penonton_output.png
 
 #### Deskripsi
 Program dibuat untuk menyimpan data penonton yang terdiri dari ID, nama, dan nomor kursi menggunakan struct dan array. Selanjutnya, data penonton diurutkan berdasarkan nomor kursi dari terkecil hingga terbesar menggunakan metode Selection Sort. Setelah data terurut, program melakukan pencarian nomor kursi menggunakan Binary Search untuk mengetahui apakah kursi tersebut sudah ditempati atau masih kosong
